@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AshFit - Nutrition</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">AshFit</div>
+        <nav>
+            <ul>
+                <li><a href="ashfit.html">Home</a></li>
+                <li><a href="fitness.html">Fitness</a></li>
+                <li><a href="nutrition.html">Nutrition</a></li>
+                <li><a href="myths.html">Medical Myths</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="nutrition">
+            <h2>Nutrition</h2>
+            <p>Eating a balanced diet means getting all the nutrients your body needs from different foods.</p>
+            <h3><strong>Groups</stong></h3>
+            <ul>
+            <li><strong>Fruits and Vegetables:</strong> Eat colorful ones for vitamins. Aim for 5 servings a day.<br><img src="https://via.placeholder.com/200x150/4CAF50/FFFFFF?text=Fruits+and+Vegetables" alt="Fruits and vegetables" style="border-radius: 5px;"></li>
+            <li><strong>Proteins:</strong> Like chicken, beans, nuts. Help build muscles.<br><img src="https://via.placeholder.com/200x150/4CAF50/FFFFFF?text=Proteins" alt="Protein foods" style="border-radius: 5px;"></li>
+            <li><strong>Carbohydrates:</strong> Bread, rice, potatoes. Give energy.<br><img src="https://via.placeholder.com/200x150/4CAF50/FFFFFF?text=Carbohydrates" alt="Carbohydrate foods" style="border-radius: 5px;"></li>
+            <li><strong>Fats:</strong> Avocado, olive oil. In moderation for healthy cells.<br><img src="https://via.placeholder.com/200x150/4CAF50/FFFFFF?text=Fats" alt="Healthy fats" style="border-radius: 5px;"></li>
+            </ul>
+        </section>
+        <section id="Simple Meal Ideas">
+            <h2>Simple Meal Ideas</h2>
+            <h3>Breakfast</h3>
+            <ul>
+            <li>Oatmeal with banana and nuts. (~350 calories)<br><img src="https://via.placeholder.com/200x150/4CAF50/FFFFFF?text=Oatmeal+Breakfast" alt="Oatmeal with banana and nuts" style="border-radius: 5px;"></li>
+            <li>Scrambled eggs with spinach and whole grain toast. (~350 calories)<br><img src="https://via.placeholder.com/200x150/4CAF50/FFFFFF?text=Eggs+Breakfast" alt="Scrambled eggs" style="border-radius: 5px;"></li>
+            </ul>
+            <h3>Lunch</h3>
+            <ul>
+            <li>Grilled chicken salad with veggies. (~400 calories)<br><img src="https://via.placeholder.com/200x150/4CAF50/FFFFFF?text=Chicken+Salad" alt="Grilled chicken salad" style="border-radius: 5px;"></li>
+            <li>Turkey sandwich on whole grain bread with lettuce and tomato. (~400 calories)<br><img src="https://via.placeholder.com/200x150/4CAF50/FFFFFF?text=Turkey+Sandwich" alt="Turkey sandwich" style="border-radius: 5px;"></li>
+            </ul>
+            <h3>Dinner</h3>
+            <ul>
+            <li>Fish with rice and broccoli. (~450 calories)<br><img src="https://via.placeholder.com/200x150/4CAF50/FFFFFF?text=Fish+Dinner" alt="Fish with rice and broccoli" style="border-radius: 5px;"></li>
+            </ul>
+            <img src="https://via.placeholder.com/400x250/FFC107/000000?text=Healthy+Meals" alt="Illustration of healthy meal options">
+            <p>Remember to drink water throughout the day!</p>
+            <img src="food-plate.jpg" alt="Diagram showing a balanced plate divided into sections for fruits, vegetables, proteins, and grains">
+        </section>
+
+        <section id="calculator">
+            <h2>Calorie Calculator</h2>
+            <p>Calculate your estimated daily calorie needs.</p>
+            <form id="calorieForm">
+                <label for="age">Age:</label>
+                <input type="number" id="age" required>
+
+                <label for="gender">Gender:</label>
+                <select id="gender" required>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                </select>
+
+                <label for="weight">Weight (kg):</label>
+                <input type="number" id="weight" required>
+
+                <label for="height">Height (cm):</label>
+                <input type="number" id="height" required>
+
+                <label for="activity">Activity Level:</label>
+                <select id="activity" required>
+                    <option value="1.2">Sedentary</option>
+                    <option value="1.375">Lightly active</option>
+                    <option value="1.55">Moderately active</option>
+                    <option value="1.725">Very active</option>
+                    <option value="1.9">Extra active</option>
+                </select>
+
+                <button type="submit">Calculate</button>
+            </form>
+            <div id="calorie-result" style="margin-top: 1rem; font-weight: bold;"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Health Education Website. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

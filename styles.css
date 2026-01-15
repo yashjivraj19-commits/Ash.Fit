@@ -1,0 +1,309 @@
+/* Import Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Montserrat:wght@400;700&family=Oswald:wght@400;700&display=swap');
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styles */
+body {
+    font-family: 'Open Sans', Arial, sans-serif;
+    line-height: 1.6;
+    color: #000000;
+    background: #ffffff;
+    scroll-behavior: smooth;
+}
+
+/* Header Styles */
+header {
+    background: linear-gradient(135deg, #1976D2 0%, #1565C0 100%);
+    color: #fff;
+    padding: 0.5rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+/* Navigation Styles */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 1rem;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    transition: background-color 0.3s;
+    font-family: 'Open Sans', sans-serif;
+}
+
+nav ul li a:hover,
+nav ul li a:focus {
+    background-color: #42A5F5;
+    border-radius: 5px;
+}
+
+/* Main Content Styles */
+main {
+    padding: 2rem;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 80px;
+}
+
+/* Hero Section */
+#hero {
+    height: 30vh;
+    margin-bottom: 2rem;
+}
+
+#hero h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+#hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background: linear-gradient(135deg, #4CAF50 0%, #66BB6A 100%);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 0 0.5rem;
+    transition: transform 0.3s, box-shadow 0.3s;
+    font-family: 'Open Sans', sans-serif;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.btn:hover,
+.btn:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+section {
+    background-color: #90EE90;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+#about {
+    background: linear-gradient(135deg, #90EE90 0%, #98FB98 100%);
+    color: #000;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-content img {
+    width: 200px;
+    height: auto;
+    margin-left: 20px;
+    border-radius: 10px;
+}
+
+#quiz {
+    background: linear-gradient(135deg, #90EE90 0%, #98FB98 100%);
+    color: #000;
+}
+
+#quiz .option {
+    background-color: rgba(255,255,255,0.2);
+    color: #018141;
+    border: 1px solid rgba(255,255,255,0.5);
+}
+
+#quiz .option:hover {
+    background-color: rgba(255,255,255,0.4);
+}
+
+section h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #212529;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+}
+
+/* Form Styles */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+form label {
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #212529;
+}
+
+form input,
+form textarea {
+    margin-bottom: 1rem;
+    padding: 0.75rem;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-family: 'Open Sans', sans-serif;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+
+form button {
+    padding: 0.75rem;
+    background: linear-gradient(135deg, #4CAF50 0%, #66BB6A 100%);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 600;
+}
+
+form button:hover,
+form button:focus {
+    background: linear-gradient(135deg, #1565C0 0%, #1976D2 100%);
+}
+
+/* Button Styles */
+button {
+    padding: 0.75rem 1.5rem;
+    background: linear-gradient(135deg, #4CAF50 0%, #66BB6A 100%);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-family: 'Open Sans', sans-serif;
+}
+
+button:hover,
+button:focus {
+    background: linear-gradient(135deg, #4d84c2 0%, #1976D2 100%);
+}
+
+/* Footer Styles */
+footer {
+    background: linear-gradient(135deg, #1976D2 0%, #1565C0 100%);
+    color: #fff;
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 2rem;
+}
+
+/* Image and Video Responsiveness */
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+
+footer h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        margin: 0.25rem 0;
+    }
+
+    main {
+        padding: 1rem;
+        margin-top: 120px;
+    }
+
+    #hero {
+        padding: 2rem 1rem;
+    }
+
+    #hero h1 {
+        font-size: 2rem;
+    }
+
+    #hero p {
+        font-size: 1rem;
+    }
+
+    .btn {
+        display: block;
+        margin: 0.5rem auto;
+        width: 200px;
+    }
+
+    section {
+        padding: 1rem;
+    }
+
+    section h2 {
+        font-size: 1.5rem;
+    }
+
+    footer {
+        padding: 1rem 0;
+    }
+}
+
+@media (max-width: 480px) {
+    #hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .btn {
+        width: 180px;
+        padding: 0.6rem 1rem;
+    }
+}
+
+/* Animations */
+@keyframes colorShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
